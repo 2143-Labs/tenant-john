@@ -1,0 +1,7 @@
+# Fluxer at chat.john.cloud.2143.me.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: t-john-fluxer
+  annotations:
+    argocd.argoproj.io/sync-options: Prune=false

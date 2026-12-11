@@ -1,0 +1,7 @@
+# Slapp signalling server; public at slapp.john.cloud.2143.me (wss) via the tenant wildcard.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: t-john-slapp
+  annotations:
+    argocd.argoproj.io/sync-options: Prune=false
