@@ -20,7 +20,7 @@ spec:
           enabled: true
           parentRefs:
             - {group: gateway.networking.k8s.io, kind: Gateway, name: t-john, namespace: traefik, sectionName: wildcard}
-        voice: {mode: "off"}
+        voice: {mode: external}
         persistence: {size: 20Gi}
         resources:
           requests: {cpu: 500m, memory: 1Gi}
