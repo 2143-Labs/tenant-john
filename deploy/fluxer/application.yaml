@@ -30,6 +30,14 @@ spec:
           keep: 7
           persistence: {enabled: true, size: 20Gi}   # own PVC, so backups cannot fill the data volume
         networkPolicy: {enabled: false}
+        existingSecret: fluxer-sso    # FLUXER_SSO_CLIENT_SECRET, from externalsecret.yaml
+        config:
+          FLUXER_SSO_ENABLED: "true"
+          FLUXER_SSO_ISSUER: https://au.2143.me
+          FLUXER_SSO_CLIENT_ID: fluxer
+          FLUXER_SSO_SCOPE: openid profile email
+          FLUXER_SSO_DISPLAY_NAME: au.2143.me
+          FLUXER_SSO_AUTO_PROVISION: "true"
   destination:
     server: https://kubernetes.default.svc
     namespace: t-john-fluxer
