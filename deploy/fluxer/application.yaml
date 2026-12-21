@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: ghcr.io/fluxerapp/charts      # OCI; Argo CD takes it without oci://
     chart: fluxer
-    targetRevision: 2026.1211.21323        # latest release on 2026-12-11
+    targetRevision: 2026.1220.165918        # latest release on 2026-12-20 (includes #4805 voice-state fix)
     helm:
       valuesObject:
         domain: chat.john.cloud.2143.me
