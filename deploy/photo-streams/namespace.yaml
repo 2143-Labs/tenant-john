@@ -1,0 +1,7 @@
+# photo-streams at photo-streams.john.cloud.2143.me.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: t-john-photo-streams
+  annotations:
+    argocd.argoproj.io/sync-options: Prune=false

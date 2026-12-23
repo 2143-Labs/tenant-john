@@ -1,0 +1,11 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: photo-streams
+  namespace: t-john-photo-streams
+spec:
+  parentRefs:
+    - {group: gateway.networking.k8s.io, kind: Gateway, name: t-john, namespace: traefik, sectionName: wildcard}
+  hostnames: [photo-streams.john.cloud.2143.me]
+  rules:
+    - backendRefs: [{name: photo-streams, port: 80}]
