@@ -26,7 +26,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: slapp
-          image: git.2143.me/2143-labs/slapp-server:__TAG__
+          image: git.2143.me/2143-labs/slapp-server:1001
           imagePullPolicy: IfNotPresent
           args: ["--listen", "0.0.0.0:8080"]
           ports:
